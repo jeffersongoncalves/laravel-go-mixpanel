@@ -2,6 +2,10 @@
 
 # Laravel Go Mixpanel
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-mixpanel?style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-mixpanel/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-mixpanel/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-mixpanel/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-go-mixpanel?style=flat-square)](LICENSE.md)
+
 [Mixpanel browser snippet](https://mixpanel.com) for [Laravel for Go](https://laravel.com/go), with its settings stored in the database: change them without a deploy.
 
 Go port of [jeffersongoncalves/laravel-mixpanel](https://github.com/jeffersongoncalves/laravel-mixpanel). The settings live in the same `settings` rows (group `mixpanel`), through [laravel-go-settings](https://github.com/jeffersongoncalves/laravel-go-settings), so a PHP app and a Go app can share them.
